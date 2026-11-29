@@ -1,5 +1,5 @@
 
-<html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -659,7 +659,7 @@ h2{
 
     <div class="letter" id="letter">
 
-      <h2>Hey Tanishka,</h2>
+      <h2>Hey TNT💣,</h2>
 
       <p>Happy Birthday!</p>
 
@@ -681,7 +681,7 @@ h2{
       <p>Have a great one. That's all. :)</p>
 
       <p class="signature">
-        — Hridyansh
+        — SUGAR WITHOUT G
       </p>
 
     </div>
