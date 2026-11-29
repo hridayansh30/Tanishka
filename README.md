@@ -727,7 +727,7 @@ h2{
 </section>
 
 <footer class="footer">
-  MADE WITH FRIENDSHIP & GOOD WISHES · HRIDYANSH
+  MADE WITH FRIENDSHIP & GOOD WISHES · HRIDAYANSH
 </footer>
 
 <script>
